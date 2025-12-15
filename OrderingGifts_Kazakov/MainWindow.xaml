@@ -5,17 +5,27 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:OrderingGifts_Kazakov"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Подарки" Height="450" Width="800">
     <Grid>
-        <TabControl Margin="0,39,0,0" Name="tabcontrol">
-            <TabItem Header="Gifts">
-                <Grid Background="#FFE5E5E5"/>
-            </TabItem>
+        <Label Content="Подарки (☞ﾟヮﾟ)☞" HorizontalAlignment="Left" Height="34" Margin="10,0,0,0" 
+               VerticalAlignment="Top" Width="274" FontSize="18" FontWeight="Bold"/>
 
+        <Button Content="Добавить" HorizontalAlignment="Left" Margin="573,13,0,0" 
+                VerticalAlignment="Top" Width="62" Height="26" Click="AddButton_Click"/>
+        <Button Content="Изменить" HorizontalAlignment="Left" Margin="643,13,0,0" 
+                VerticalAlignment="Top" Width="62" Height="26" Click="EditButton_Click"/>
+        <Button Content="Удалить" HorizontalAlignment="Left" Margin="716,13,0,0" 
+                VerticalAlignment="Top" Width="62" Height="26" Click="DeleteButton_Click"/>
+
+        <TabControl Margin="0,39,0,0" Name="tabControl">
+            <TabItem Header="Gifts">
+                <!-- DataGrid для отображения данных -->
+                <DataGrid x:Name="giftsDataGrid" 
+                          AutoGenerateColumns="True"
+                          IsReadOnly="True"
+                          GridLinesVisibility="Horizontal"
+                          SelectionMode="Single"/>
+            </TabItem>
         </TabControl>
-        <Label Content="Подарки (☞ﾟヮﾟ)☞" HorizontalAlignment="Left" Height="34" Margin="10,0,0,0" VerticalAlignment="Top" Width="274" FontSize="18" FontWeight="Bold"/>
-        <Button Content="Добавить" HorizontalAlignment="Left" Margin="573,13,0,0" VerticalAlignment="Top" Width="62" Height="26" />
-        <Button Content="Изменить" HorizontalAlignment="Left" Margin="643,13,0,0" VerticalAlignment="Top" Width="62" Height="26"/>
-        <Button Content="Удалить" HorizontalAlignment="Left" Margin="716,13,0,0" VerticalAlignment="Top" Width="62" Height="26"/>
     </Grid>
 </Window>
