@@ -47,8 +47,29 @@ namespace OrderingGifts_Kazakov
                 giftsDataGrid.ItemsSource = dataTable.DefaultView;
             }
         }
-        private void AddButton_Click(object sender, RoutedEventArgs e) { }
-        private void EditButton_Click(object sender, RoutedEventArgs e) { }
-        private void DeleteButton_Click(object sender, RoutedEventArgs e) { }
+        private void AddButton_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+        private void EditButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (giftsDataGrid.SelectedItem is DataRowView selectedRow)
+            {
+                string name = selectedRow["ФИО"].ToString();
+                string mess = selectedRow["Сообщение"].ToString();
+                string adress = selectedRow["Адрес"].ToString();
+                DateTime date = Convert.ToDateTime(selectedRow["Дата отправления"]);
+                string mail = selectedRow["ЭлПочта"].ToString();
+            }
+            else
+            {
+                MessageBox.Show("Выберите строку.");
+            }
+            
+        }
+        private void DeleteButton_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }

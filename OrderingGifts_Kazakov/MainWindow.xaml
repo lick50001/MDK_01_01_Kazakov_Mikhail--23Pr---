@@ -19,12 +19,10 @@
 
         <TabControl Margin="0,39,0,0" Name="tabControl">
             <TabItem Header="Gifts">
-                <!-- DataGrid для отображения данных -->
-                <DataGrid x:Name="giftsDataGrid" 
-                          AutoGenerateColumns="True"
-                          IsReadOnly="True"
-                          GridLinesVisibility="Horizontal"
-                          SelectionMode="Single"/>
+                <DataGrid x:Name="giftsDataGrid"
+                  AutoGenerateColumns="True"
+                  SelectionMode="Single"
+                  RowEditEnding="giftsDataGrid_RowEditEnding"/>
             </TabItem>
         </TabControl>
     </Grid>
